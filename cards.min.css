@@ -9,18 +9,18 @@ body {
   background: #eee7eb;
 }
 
-.cedmap-container {
+.custom-card-container {
   padding: 0 40px;
 }
 
-.cedmap-grid {
+.custom-card-grid {
   display: flex;
   flex-wrap: wrap;
   gap: 20px;
   margin-top: 40px;
 }
 
-.cedmap-card {
+.custom-card {
   flex: 1 1 calc(33.333% - 20px);
   min-width: 250px;
   position: relative;
@@ -30,14 +30,15 @@ body {
   overflow: hidden;
   transition: all 0.3s ease;
   text-decoration: none;
+  min-height: 230px;
 }
 
-.cedmap-card:hover {
+.custom-card:hover {
   transform: translateY(-6px) scale(1.01);
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
 }
 
-.cedmap-card::after {
+.custom-card::after {
   content: "";
   position: absolute;
   width: 145px;
@@ -49,7 +50,7 @@ body {
   pointer-events: none;
 }
 
-.cedmap-card::before {
+.custom-card::before {
   content: "";
   position: absolute;
   width: 120px;
@@ -61,7 +62,7 @@ body {
   filter: blur(20px);
 }
 
-.cedmap-badge {
+.custom-card-badge {
   padding: 9px 17px;
   border-radius: 8px;
   border: 1px solid rgba(255, 255, 255, 0.4);
@@ -73,9 +74,10 @@ body {
   margin-bottom: 10px;
 }
 
-.cedmap-subtitle {
-  font-size: 15px;
-  margin-top: 15px;
+.custom-card-subtitle {
+  font-size: 20px;
+  margin-top: 30px;
+  font-weight: bold;
 }
 
 /* THEMES */
@@ -107,13 +109,13 @@ body {
 /* RESPONSIVE */
 
 @media (max-width: 900px) {
-  .cedmap-card {
+  .custom-card {
     flex: 1 1 calc(50% - 20px);
   }
 }
 
 @media (max-width: 500px) {
-  .cedmap-card {
+  .custom-card {
     flex: 1 1 100%;
   }
 }
